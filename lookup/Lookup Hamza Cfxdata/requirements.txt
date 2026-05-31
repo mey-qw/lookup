@@ -1,0 +1,6 @@
+discord
+requests
+colorama
+pythonping
+chardet
+aiofiles

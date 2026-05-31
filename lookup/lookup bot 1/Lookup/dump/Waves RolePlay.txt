@@ -1,0 +1,2 @@
+{"endpoint": "127.0.0.1:1234", "id": 913, "identifiers": ["steam:11000011837d6c9", "license:df538531be8f80ccb12a41eac629c4dffbfe1ed6", "discord:481753507679043584", "license2:df538531be8f80ccb12a41eac629c4dffbfe1ed6"], "name": "Czolak", "ping": 62}
+{"endpoint": "127.0.0.1:1234", "id": 923, "identifiers": ["license:acbe10e631e8eb90db37457d227fca2f3abab477", "xbl:2535423801056641", "live:914798373000336", "discord:937771032536842241", "license2:acbe10e631e8eb90db37457d227fca2f3abab477"], "name": "patryk hajt", "ping": 46}
